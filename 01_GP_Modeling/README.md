@@ -4,7 +4,7 @@ This folder supports the GP analyses reported in the manuscript.
 
 ## Notebook
 
-`01_GP_Model_Development_Validation_SHAP.ipynb` combines (i) the constrained-set internal split, GP evaluation and SHAP interpretation, and (ii) independent hold-out testing and uncertainty calibration. It preserves the modeling specifications and calculations of the two input notebooks, while removing the duplicate GP factory and redundant imports.
+`01_GP_Model_Development_Validation_SHAP_with_sequential_BO.ipynb` combines (i) the constrained-set internal split, GP evaluation and SHAP interpretation, and (ii) independent hold-out testing and uncertainty calibration. It preserves the modeling specifications and calculations of the two input notebooks, while removing the duplicate GP factory and redundant imports. It also perform SHAP analysis and assess GP predictive capabilities after the BO cycles.
 
 ## Data
 
