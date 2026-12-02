@@ -2,7 +2,7 @@
 ## Contents
 - `Kinetic_ModelB_Uncertainty_and_Identifiability.ipynb`: eight-section consolidated notebook
 - `data/Kinetic_ModelB_data.xlsx`: source workbook for Kinetic Model B (`Experiment_Data`, `Conditions`, `MATLAB_Results`, plus README)
-- - `Kinetic_ModelA.ipynb`: consolidated notebook
+- `Kinetic_ModelA.ipynb`: consolidated notebook
 - `data/Kinetic_ModelA_data.xlsx`: source workbook for Kinetic Model A
 - 
 ## Run
