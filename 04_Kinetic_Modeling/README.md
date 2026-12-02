@@ -10,6 +10,6 @@ From this folder, create a fresh Python environment, install `pip install -r req
 
 ## Scientific notes
 - The Python kinetics are fit in an effective-rate representation (`beta_B`, `beta_M`, `beta_T`, `k6`, `k7`, `k8`). These numerical parameters are **not interchangeable** with the original eight-rate parameter list.
-- The notebook tests four pathways, while SI Table S8 reports three. Mapping: full M1, no-direct-TPA M3→SI M2, sequential M4→SI M3. No-deactivation M2 is code-only.
+- The notebook tests four pathways, while SI reports three. Mapping: full M1, no-direct-TPA M3→SI M2, sequential M4→SI M3. No-deactivation M2 is code-only.
 - All-condition t intervals and the two-condition bootstrap intervals are different uncertainty procedures.
 
