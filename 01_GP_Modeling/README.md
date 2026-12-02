@@ -10,8 +10,8 @@ This folder supports the GP analyses reported in the manuscript.
 
 - `constrained_203.xlsx` — `constrained` sheet, 203 observations.
 - `holdout_237.xlsx` — `clean` sheet, 237 observations.
+- `recorded_evaluations_for_gp.csv`  to assess GP predictive capabilties after BO cycles.
 
-Place both input files next to the notebook, or in `data/` with the notebook in the repository root or `notebooks/`.
 
 ## Reproduce
 
