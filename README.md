@@ -31,7 +31,7 @@ Each analysis folder includes its own `README.md` and `requirements.txt`.
 
 ## Dependencies
 
-The four supplied workflows have different requirements and package/API compatibility constraints. Use **their folder-specific requirements**, not a single untested merged environment. In particular, the Bayesian optimization code depends on BayBE/BoTorch and should be tested with a compatible software release.
+The four supplied workflows have different requirements and package/API compatibility constraints. Use **their folder-specific requirements**. In particular, the Bayesian optimization code depends on BayBE/BoTorch and should be tested with a compatible software release.
 
 ## Data and reproducibility
 
