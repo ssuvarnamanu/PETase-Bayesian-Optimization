@@ -32,6 +32,22 @@ Each analysis folder includes its own `README.md` and `requirements.txt`.
 ## Dependencies
 
 The four supplied workflows have different requirements and package/API compatibility constraints. Use **their folder-specific requirements**. In particular, the Bayesian optimization code depends on BayBE/BoTorch and should be tested with a compatible software release.
+Currently the following packages and version have been used:
+•	Python: 3.13.5
+•	numpy: 2.1.3
+•	pandas: 2.2.3
+•	scipy: 1.15.3
+•	scikit-learn: 1.8.0
+•	matplotlib: 3.10.0
+•	seaborn: 0.13.2
+•	shap: 0.48.0
+•	openpyxl: 3.1.5
+•	threadpoolctl: 3.5.0
+•	baybe: 0.14.1
+•	botorch: 0.15.1
+•	gpytorch: 1.14
+•	torch: 2.8.0
+•	joblib: 1.4.2
 
 ## Data and reproducibility
 
